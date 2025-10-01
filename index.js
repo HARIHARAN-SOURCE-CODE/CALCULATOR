@@ -29,7 +29,7 @@ class calculator
     {
         
         if(this.displayval==="") {
-            alert("Enter a number first");
+            alert("Enter valid number");
             return;
         }
 
@@ -52,7 +52,7 @@ class calculator
     {
         
         if(this.operator==="" || this.displayval==="") {
-            alert("Incomplete expression");
+            alert("invalid input");
             return;
         }
 
